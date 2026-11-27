@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datasets (downloaded by notebooks)
+08-deep-learning/clothing-dataset-small/
