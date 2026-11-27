@@ -1,0 +1,22 @@
+[project]
+name = "08-deep-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Gustavo Russo", email = "gustavo.russo@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.3.0",
+    "ipython>=9.17.1",
+    "jupyter>=1.1.1",
+    "tensorflow>=2.21.0",
+]
+
+[project.scripts]
+08-deep-learning = "08_deep_learning:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
