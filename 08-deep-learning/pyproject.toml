@@ -16,6 +16,7 @@ dependencies = [
     "pillow>=13.0.0",
     # Official TF wheels lack sm_120 (RTX 50 / Blackwell). Local community build:
     # https://github.com/Syraxius/TensorflowDockerBuilder/releases/tag/v2.21.0-sm120-cuda128-py310-py313
+    "scipy>=1.18.1",
     "tensorflow[and-cuda]",
 ]
 
