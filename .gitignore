@@ -222,3 +222,5 @@ __marimo__/
 
 # Local TensorFlow community wheels (large; download from GitHub releases)
 08-deep-learning/.wheels/
+08-deep-learning/data.zip
+08-deep-learning/data/*
