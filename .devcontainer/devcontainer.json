@@ -3,11 +3,28 @@
   "build": {
     "dockerfile": "Dockerfile"
   },
+  "features": {
+    "ghcr.io/devcontainers/features/nvidia-cuda:3": {
+      "cudaVersion": "12.5",
+      "installCudnn": true,
+      "installToolkit": false
+    }
+  },
+  "hostRequirements": {
+    "gpu": "optional"
+  },
+  "runArgs": [
+    "--gpus",
+    "all",
+    "--shm-size=2g"
+  ],
+  "containerEnv": {
+    "UV_LINK_MODE": "copy",
+    "NVIDIA_VISIBLE_DEVICES": "all",
+    "NVIDIA_DRIVER_CAPABILITIES": "compute,utility"
+  },
   "postCreateCommand": "uv sync",
   "forwardPorts": [8888],
-  "containerEnv": {
-    "UV_LINK_MODE": "copy"
-  },
   "customizations": {
     "vscode": {
       "extensions": [
