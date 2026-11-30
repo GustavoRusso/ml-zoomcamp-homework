@@ -7,13 +7,24 @@ authors = [
     { name = "Gustavo Russo", email = "gustavo.russo@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "ipykernel>=7.4.0",
+    "ipython>=9.19.1",
+    "numpy>=2.5.4",
+    "pillow>=13.0.0",
+    "torch>=2.11.0",
+    "torchaudio>=2.11.0",
+    "torchvision>=0.26.0",
+]
 
 [project.scripts]
 08-deep-learning-pytorch = "_08_deep_learning_pytorch:main"
 
 [tool.uv.build-backend]
 module-name = "_08_deep_learning_pytorch"
+
+[[tool.uv.index]]
+url = "https://download.pytorch.org/whl/cu128"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]
