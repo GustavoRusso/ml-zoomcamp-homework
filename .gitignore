@@ -219,3 +219,6 @@ __marimo__/
 
 # Datasets (downloaded by notebooks)
 08-deep-learning/clothing-dataset-small/
+
+# Local TensorFlow community wheels (large; download from GitHub releases)
+08-deep-learning/.wheels/

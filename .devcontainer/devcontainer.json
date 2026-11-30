@@ -14,8 +14,7 @@
     "gpu": "optional"
   },
   "runArgs": [
-    "--gpus",
-    "all",
+    "--gpus=all",
     "--shm-size=2g"
   ],
   "containerEnv": {

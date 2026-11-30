@@ -13,7 +13,11 @@ dependencies = [
     "jupyter>=1.1.1",
     "matplotlib>=3.11.2",
     "pillow>=13.0.0",
-    "tensorflow>=2.21.0",
+    # Official TF wheels lack sm_120 (RTX 50 / Blackwell). Use community build:
+    # https://github.com/Syraxius/TensorflowDockerBuilder/releases/tag/v2.21.0-sm120-cuda128-py310-py313
+    # Install with:
+    #   uv pip install './.wheels/tensorflow-2.21.0+selfbuild-cp312-cp312-linux_x86_64.whl[and-cuda]'
+    "tensorflow==2.21.0",
 ]
 
 [project.scripts]
